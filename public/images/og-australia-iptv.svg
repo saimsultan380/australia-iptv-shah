@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#012169" />
+  <rect x="0" y="0" width="1200" height="10" fill="#E4002B" />
+  <!-- Southern Cross Constellation (Flat White, Zero Glow) -->
+  <g stroke="rgba(255,255,255,0.22)" stroke-width="1.5">
+    <line x1="960" y1="100" x2="960" y2="520" />
+    <line x1="830" y1="275" x2="1090" y2="235" />
+  </g>
+  <!-- Gamma Crucis -->
+  <polygon points="960,72 965,89 982,83 971,97 987,106 969,107 972,125 960,112 948,125 951,107 933,106 949,97 938,83 955,89" fill="#FFFFFF" />
+  <!-- Beta Crucis -->
+  <polygon points="830,247 835,264 852,258 841,272 857,281 839,282 842,300 830,287 818,300 821,282 803,281 819,272 808,258 825,264" fill="#FFFFFF" />
+  <!-- Delta Crucis -->
+  <polygon points="1090,207 1095,224 1112,218 1101,232 1117,241 1099,242 1102,260 1090,247 1078,260 1081,242 1063,241 1079,232 1068,218 1085,224" fill="#FFFFFF" />
+  <!-- Epsilon Crucis (5-point) -->
+  <polygon points="1026,332 1030,344 1043,344 1032,352 1036,364 1026,356 1016,364 1020,352 1009,344 1022,344" fill="#FFFFFF" />
+  <!-- Alpha Crucis -->
+  <polygon points="960,492 965,509 982,503 971,517 987,526 969,527 972,545 960,532 948,545 951,527 933,526 949,517 938,503 955,509" fill="#FFFFFF" />
+
+  <!-- Typographic Wordmark & Headline -->
+  <rect x="80" y="100" width="54" height="54" rx="12" fill="#FFFFFF" />
+  <polygon points="107,111 110,121 120,117 114,126 123,131 112,132 114,142 107,134 100,142 102,132 91,131 100,126 94,117 104,121" fill="#012169" />
+  <text x="152" y="136" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.5">AUSTRALIA IPTV</text>
+
+  <text x="80" y="270" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">IPTV Australia:</text>
+  <text x="80" y="352" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">AU IPTV Subscription</text>
+  <text x="80" y="434" fill="#E4002B" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">&amp; Free IPTV Trial</text>
+
+  <rect x="80" y="486" width="320" height="58" rx="12" fill="#E4002B" />
+  <text x="112" y="523" fill="#FFFFFF" font-family="monospace" font-size="22" font-weight="700" letter-spacing="1.5">PLANS FROM $12 / MO</text>
+</svg>

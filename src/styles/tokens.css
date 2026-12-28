@@ -1,1 +1,100 @@
+/* ==========================================================================
+   AUSTRALIA IPTV — DESIGN TOKENS
+   Theme: Australian National Colours (Navy, Red, White) — Light-First Only
+   Zero gradients. Zero coloured glows. Flat, confident editorial identity.
+   ========================================================================== */
 
+:root {
+  color-scheme: light;
+
+  /* 1. Australian Flag Colours */
+  --navy: #012169;
+  --navy-deep: #00133F;
+  --red: #E4002B;
+  --red-hover: #C00024;
+  --white: #FFFFFF;
+
+  /* 2. Supporting Tones */
+  --ink: #0B1533;
+  --ink-2: #4B5877;
+  --navy-50: #EEF2FA;
+  --navy-100: #DDE5F5;
+  --red-50: #FFEFF1;
+  --line: #DDE3F0;
+  --star: #FFFFFF;
+
+  /* Subtle structural hairlines on dark navy bands (flat alpha, never gradient) */
+  --line-on-navy: rgba(255, 255, 255, 0.16);
+  --surface-on-navy: rgba(255, 255, 255, 0.06);
+
+  /* 3. Font Families (bound via next/font on <html>) */
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-body: var(--font-instrument), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* 4. Balanced Fluid Typography Scale (Mobile 360px → Desktop 1440px+) */
+  /* Hero H1: 28px mobile → 47.2px desktop */
+  --text-hero: clamp(1.75rem, 1.25rem + 2.2vw, 2.95rem);
+  /* Section H2: 24px mobile → 38px desktop */
+  --page-heading-size: clamp(1.5rem, 1.12rem + 1.65vw, 2.375rem);
+  --page-heading-weight: 650;
+  --page-heading-line-height: 1.16;
+  /* Sub-banners & Card H3s */
+  --text-h3-lg: clamp(1.2rem, 1.05rem + 0.65vw, 1.5rem); /* 19px → 24px */
+  --text-h3: clamp(1.05rem, 0.98rem + 0.32vw, 1.2rem);   /* 16.8px → 19.2px */
+  --text-h4: clamp(0.975rem, 0.94rem + 0.2vw, 1.0625rem); /* 15.6px → 17px */
+
+  /* Proportional Display Numerals (Mobile-safe, crisp desktop impact) */
+  --text-numeral-xl: clamp(2.5rem, 1.9rem + 2.6vw, 3.85rem);  /* 40px → 61.6px */
+  --text-numeral-lg: clamp(2.25rem, 1.8rem + 2vw, 3.25rem);   /* 36px → 52px */
+  --text-numeral-md: clamp(1.75rem, 1.45rem + 1.3vw, 2.35rem); /* 28px → 37.6px */
+
+  /* Body & Mono Labels */
+  --text-body-lg: clamp(0.96875rem, 0.93rem + 0.2vw, 1.0625rem); /* 15.5px → 17px */
+  --text-body: clamp(0.9375rem, 0.91rem + 0.15vw, 1rem);         /* 15px → 16px */
+  --text-small: 0.875rem;                                        /* 14px */
+  --text-label: clamp(0.6875rem, 0.66rem + 0.1vw, 0.75rem);      /* 11px → 12px */
+
+  /* Tracking & Leading */
+  --tracking-display: -0.028em;
+  --tracking-heading: -0.022em;
+  --tracking-numeral: -0.035em;
+  --tracking-mono: 0.1em;
+  --leading-display: 1.12;
+  --leading-body: 1.6;
+
+  /* 5. Layout & 8px Spacing Scale */
+  --container-max: 1320px;
+  --container-px: clamp(1rem, 3.5vw, 2.5rem);
+  /* Section vertical rhythm: 56px mobile → 112px desktop */
+  --section-py: clamp(3.5rem, 7vw, 7rem);
+  --section-py-lg: clamp(4rem, 8vw, 8rem);
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 2.5rem;
+  --space-6: 3rem;
+  --space-8: 4rem;
+  --space-10: 5rem;
+  --space-12: 6rem;
+
+  /* 6. Corner Radius System */
+  --radius-frame: 18px;   /* Cards, bento tiles, hardware frames */
+  --radius-control: 10px; /* Buttons, chips, tabs, inner UI tiles */
+
+  /* 7. Neutral Navy-Tinted Depth (devices & floating UI only — no glows) */
+  --shadow-device: 0 24px 60px rgba(1, 33, 105, 0.14), 0 4px 12px rgba(1, 33, 105, 0.08);
+  --shadow-float: 0 16px 40px rgba(1, 33, 105, 0.12), 0 4px 12px rgba(1, 33, 105, 0.08);
+  --shadow-card-hover: 0 20px 48px rgba(1, 33, 105, 0.12), 0 4px 12px rgba(1, 33, 105, 0.06);
+
+  /* 8. Motion & Timing */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 180ms;
+  --duration-base: 300ms;
+  --duration-reveal: 750ms;
+  --duration-hero: 1200ms;
+}

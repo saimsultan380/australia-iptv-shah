@@ -1,0 +1,93 @@
+.hero {
+  padding-top: 64px;
+  background: var(--navy);
+  color: white;
+}
+.stage {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: max(46vw, calc(100svh - 140px));
+}
+.art {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  mask-image: linear-gradient(to right, #0002 18%, #0004 42%, black 66%);
+}
+.art img {
+  object-fit: cover;
+  object-position: var(--focus) top;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+  transform-origin: 72% 20%;
+}
+.art img[data-active="true"] {
+  opacity: 1;
+  animation: zoom 9s ease-out forwards;
+}
+@keyframes zoom {
+  to { transform: scale(1.065); }
+}
+.copy {
+  width: 55%;
+  padding-block: clamp(36px, 4.5vw, 80px);
+}
+.copy h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  font-weight: 700;
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  text-wrap: balance;
+  margin-bottom: 18px;
+}
+.copy h1 span {
+  color: var(--red);
+  white-space: nowrap;
+}
+.copy p {
+  font-size: clamp(14.75px, 1.05vw, 16.75px);
+  line-height: 1.58;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 64ch;
+  margin-top: 12px;
+  text-wrap: pretty;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+}
+@media (max-width: 1100px) {
+  .copy { width: 60%; }
+  .art { mask-image: linear-gradient(to right, #0002 36%, #0005 55%, black 72%); }
+}
+@media (max-width: 900px) {
+  .stage { min-height: auto; display: block; }
+  .art {
+    position: relative;
+    height: clamp(220px, 60vw, 360px);
+    mask-image: linear-gradient(black 64%, transparent);
+  }
+  .art img { object-position: var(--mobile) top; }
+  .copy { width: 100%; padding-block: 0 32px; margin-top: -18px; }
+  .copy h1 { margin-bottom: 14px; }
+}
+@media (max-width: 480px) {
+  .actions {
+    gap: 8px;
+  }
+  .actions a {
+    font-size: 13px;
+    padding-inline: 13px;
+    height: 38px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .art img[data-active] { animation: none; transition: none; }
+}

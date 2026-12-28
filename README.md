@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Australia IPTV (`australia-iptv`)
 
-## Getting Started
+Light-first streaming website themed on the Australian national flag colours (`#012169` Navy, `#E4002B` Red, `#FFFFFF` White) with a geometric Southern Cross constellation motif and 100% code-built product screens.
 
-First, run the development server:
+## Stack
+
+- **Framework:** Next.js 16 (App Router, Turbopack, Cache Components) + TypeScript
+- **Styling:** Tailwind CSS v4 + CSS Design Tokens (`src/styles/tokens.css`)
+- **Motion:** GSAP + ScrollTrigger + Lenis smooth scroll + Framer Motion UI states
+- **Icons:** `@phosphor-icons/react` (Regular weight)
+- **Fonts:** Self-hosted via `next/font/google` (`Bricolage Grotesque`, `Instrument Sans`, `IBM Plex Mono`)
+
+## Local Development & Build
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server (http://localhost:3000)
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Lint check
+npm run lint
+
+# Production build & start
+npm run build
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Architecture
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `src/styles/tokens.css` — Colour, typography, 8px spacing, `20px`/`12px` radius, navy-tinted shadow, and motion tokens.
+- `src/lib/siteContent.ts` — Verbatim copy from `content.md` (single source of truth).
+- `src/components/SouthernCross.tsx` — `<SouthernCross />`, `<CommonwealthStar />`, and `<StarRule />` geometric SVG primitives.
+- `src/components/devices/` — Code-built `TvFrame`, `LaptopFrame`, `TabletFrame`, `PhoneFrame`, `DeviceLineup`, `EpgStrip`, `StepIllustrations`, and `ResellerDashboardFrame`.
+- `src/sections/` — All 15 story-ordered page sections.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Environment & Placeholders to Configure
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Production URL:** Set `NEXT_PUBLIC_SITE_URL=https://your-domain.com.au` in `.env.local` for canonical URLs, `sitemap.xml`, `robots.txt`, and OpenGraph tags.
+2. **Brand Logo:** Replace `src/components/BrandWordmark.tsx` (`data-placeholder="brand-logo"`) and `public/images/og-australia-iptv.svg` when your final SVG/PNG logo is ready.
+3. **Checkout, Trial & Support Destinations:** Search for `placeholderAction` and `data-placeholder` across `src/sections/` to wire your live checkout, free-trial request, WhatsApp/chat, support email, and legal policy URLs.

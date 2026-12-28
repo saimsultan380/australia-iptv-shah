@@ -1,0 +1,5 @@
+.footer {
+  --curve-depth: clamp(24px, 4vw, 64px);
+  border-radius: 50% 50% 0 0 / var(--curve-depth) var(--curve-depth) 0 0;
+  padding-top: calc(var(--curve-depth) + 2.5rem);
+}

@@ -1,0 +1,32 @@
+.visual {
+  overflow: hidden;
+  border-radius: var(--radius-frame);
+  background: var(--navy-deep);
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center 44%;
+}
+
+@media (min-width: 64rem) {
+  .visual {
+    width: 88%;
+    max-width: 660px;
+    margin-inline: auto;
+  }
+}
+
+@media (min-width: 64rem) and (min-height: 35rem) and (prefers-reduced-motion: no-preference) {
+  .visual {
+    position: sticky;
+    top: 98px;
+  }
+
+  .image {
+    max-height: calc(100svh - 122px);
+  }
+}
