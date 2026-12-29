@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Check } from "@phosphor-icons/react/dist/ssr";
 import { RESELLER_CONTENT } from "@/lib/siteContent";
+import { getWhatsAppUrl } from "@/lib/legal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Button } from "@/components/Button";
 
@@ -60,16 +61,22 @@ export function ResellerSection() {
               <Button
                 variant="primary"
                 size="md"
-                href="#footer-contact"
-                placeholderAction="become-iptv-reseller"
+                href={getWhatsAppUrl(
+                  "Hi, I would like to become an Australia IPTV reseller."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {RESELLER_CONTENT.primaryCta}
               </Button>
               <Button
                 variant="outline-navy"
                 size="md"
-                href="#footer-contact"
-                placeholderAction="enquire-reseller-plans"
+                href={getWhatsAppUrl(
+                  "Hi, I would like to enquire about Australia IPTV reseller plans."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {RESELLER_CONTENT.secondaryCta}
               </Button>

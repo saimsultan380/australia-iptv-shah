@@ -5,7 +5,9 @@ export const SITE_NAME = "Australia IPTV";
 export const PRODUCTION_HOST = new URL(SITE_ORIGIN).hostname;
 
 // Update a route's date when its content, structured data or links materially change.
-export const HOME_ROUTE = { href: "/", lastModified: "2026-12-28" } as const;
+export const HOME_ROUTE = { href: "/", lastModified: "2026-12-29" } as const;
+export const SUBSCRIPTION_ROUTE = { href: "/iptv-subscription/", lastModified: "2026-12-29" } as const;
+export const CONTACT_ROUTE = { href: "/contact/", lastModified: "2026-12-29" } as const;
 export const LEGAL_ROUTES = [
   {
     href: "/terms-of-service/",
@@ -33,8 +35,9 @@ export const LEGAL_ROUTES = [
   },
 ] as const;
 
-export const INDEXABLE_ROUTES = [HOME_ROUTE, ...LEGAL_ROUTES];
-type PagePath = (typeof INDEXABLE_ROUTES)[number]["href"];
+export const INDEXABLE_ROUTES = [HOME_ROUTE, SUBSCRIPTION_ROUTE, CONTACT_ROUTE];
+export const ALL_ROUTES = [...INDEXABLE_ROUTES, ...LEGAL_ROUTES];
+type PagePath = (typeof ALL_ROUTES)[number]["href"];
 
 export function canonicalUrl(path: PagePath) {
   return new URL(path, SITE_ORIGIN).href;
@@ -50,7 +53,7 @@ export function isPreviewEnvironment() {
   );
 }
 
-const socialImage = {
+const defaultSocialImage = {
   url: "/images/og-australia-iptv.png",
   width: 1200,
   height: 630,
@@ -58,7 +61,7 @@ const socialImage = {
   alt: "Australia IPTV",
 };
 
-export function pageMetadata(path: PagePath, title: string, description: string): Metadata {
+export function pageMetadata(path: PagePath, title: string, description: string, socialImage = defaultSocialImage): Metadata {
   const url = canonicalUrl(path);
   return {
     title,
@@ -82,8 +85,11 @@ export function pageMetadata(path: PagePath, title: string, description: string)
   };
 }
 
-export function legalMetadata(path: (typeof LEGAL_ROUTES)[number]["href"]) {
+export function legalMetadata(path: (typeof LEGAL_ROUTES)[number]["href"]): Metadata {
   const route = LEGAL_ROUTES.find((entry) => entry.href === path);
   if (!route) throw new Error(`Unknown legal route: ${path}`);
-  return pageMetadata(path, `${route.label} | ${SITE_NAME}`, route.description);
+  return {
+    ...pageMetadata(path, `${route.label} | ${SITE_NAME}`, route.description),
+    robots: { index: false, follow: true },
+  };
 }

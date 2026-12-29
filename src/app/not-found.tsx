@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BrandWordmark } from "@/components/BrandWordmark";
+import { CONTACT_ROUTE } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Page Not Found | Australia IPTV",
@@ -23,7 +24,7 @@ export default function NotFound() {
           </Link>
           <Link href="/#pricing" className="text-navy underline-offset-4 hover:underline">View plans</Link>
           <Link href="/#free-trial" className="text-navy underline-offset-4 hover:underline">Free trial</Link>
-          <Link href="/#footer-contact" className="text-navy underline-offset-4 hover:underline">Contact support</Link>
+          <Link href={CONTACT_ROUTE.href} className="text-navy underline-offset-4 hover:underline">Contact support</Link>
         </div>
       </div>
     </main>

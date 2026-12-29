@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/Button";
 import { SectionHeader } from "@/components/SectionHeader";
 import { HERO_CONTENT } from "@/lib/siteContent";
+import { SUBSCRIPTION_ROUTE } from "@/lib/seo";
 import styles from "./HeroSection.module.css";
 
 const slides = [
@@ -63,7 +64,7 @@ export function HeroSection() {
             <h1 id="hero-title">{titleStart}<span>{titleAccent}</span></h1>
             {HERO_CONTENT.paragraphs.map(text => <p key={text}>{text}</p>)}
             <div className={styles.actions}>
-              <Button size="md" href="#pricing">{HERO_CONTENT.primaryCta}</Button>
+              <Button size="md" href={SUBSCRIPTION_ROUTE.href}>{HERO_CONTENT.primaryCta}</Button>
               <Button size="md" variant="outline-white" href="#free-trial" withArrow={false}>
                 {HERO_CONTENT.secondaryCta}
               </Button>

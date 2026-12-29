@@ -1,5 +1,5 @@
 import { LegalPage } from "@/components/LegalPage";
-import { SUPPORT_EMAIL } from "@/lib/legal";
+import { getWhatsAppUrl, SUPPORT_PHONE } from "@/lib/legal";
 import { legalMetadata } from "@/lib/seo";
 
 const path = "/dmca/";
@@ -40,9 +40,15 @@ export default function DmcaPolicyPage() {
         <p>
           If you are a copyright owner or authorised agent and believe that
           material accessible through Australia IPTV infringes your rights,
-          please email{" "}
-          <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> with the
-          following details:
+          please contact us via WhatsApp at{" "}
+          <a
+            href={getWhatsAppUrl("Hi, I have a copyright or DMCA notice for Australia IPTV.")}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {SUPPORT_PHONE}
+          </a>{" "}
+          with the following details:
         </p>
         <p>
           1. Your full name, organisation, and contact email or phone number.

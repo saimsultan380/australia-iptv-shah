@@ -22,7 +22,7 @@ export function BrandWordmark({
         aria-hidden="true"
       >
         <Image
-          src="/images/australia-iptv-mark.png"
+          src="/images/australia-iptv-flag-mark.png"
           alt=""
           width={32}
           height={32}

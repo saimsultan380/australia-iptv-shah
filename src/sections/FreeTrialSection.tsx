@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { FREE_TRIAL_CONTENT } from "@/lib/siteContent";
+import { getWhatsAppUrl } from "@/lib/legal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { CommonwealthStar } from "@/components/SouthernCross";
 import { Button } from "@/components/Button";
@@ -71,16 +72,22 @@ export function FreeTrialSection() {
                 <Button
                   variant="primary"
                   size="md"
-                  href="#footer-contact"
-                  placeholderAction="request-free-trial"
+                  href={getWhatsAppUrl(
+                    "Hi, I would like to request an Australia IPTV free trial."
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   {FREE_TRIAL_CONTENT.primaryCta}
                 </Button>
                 <Button
                   variant="outline-navy"
                   size="md"
-                  href="#footer-contact"
-                  placeholderAction="contact-our-team"
+                  href={getWhatsAppUrl(
+                    "Hi, I have a question about Australia IPTV."
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   {FREE_TRIAL_CONTENT.secondaryCta}
                 </Button>

@@ -2,7 +2,11 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { BrandWordmark } from "@/components/BrandWordmark";
 import { JsonLd } from "@/components/JsonLd";
-import { LEGAL_LINKS, SUPPORT_EMAIL } from "@/lib/legal";
+import {
+  getWhatsAppUrl,
+  LEGAL_LINKS,
+  SUPPORT_PHONE,
+} from "@/lib/legal";
 import { canonicalUrl } from "@/lib/seo";
 
 export function LegalPage({
@@ -43,11 +47,18 @@ export function LegalPage({
           <div className="mt-8 space-y-8 text-ink-2 [&_h2]:mb-2 [&_h2]:font-display [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:text-navy [&_p+p]:mt-3 [&_a]:font-semibold [&_a]:text-navy [&_a]:underline [&_a]:underline-offset-4">
             {children}
           </div>
-          <div className="mt-10 rounded-frame border border-line bg-navy-50 p-5 sm:p-6">
+          <div className="mt-10 rounded-frame border border-line bg-navy-50 p-5 sm:p-6 space-y-1.5">
             <p className="font-semibold text-navy">Contact Australia IPTV</p>
-            <a href={`mailto:${SUPPORT_EMAIL}`} className="break-words text-sm text-navy underline underline-offset-4">
-              {SUPPORT_EMAIL}
-            </a>
+            <div className="text-sm">
+              <a
+                href={getWhatsAppUrl("Hi, I have an enquiry regarding Australia IPTV.")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono font-medium text-navy underline underline-offset-4"
+              >
+                WhatsApp: {SUPPORT_PHONE}
+              </a>
+            </div>
           </div>
         </article>
       </main>

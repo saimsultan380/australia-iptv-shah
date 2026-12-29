@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { List, X } from "@phosphor-icons/react";
 import { BrandWordmark } from "@/components/BrandWordmark";
 import { Button } from "@/components/Button";
+import { CONTACT_ROUTE, SUBSCRIPTION_ROUTE } from "@/lib/seo";
 
 const NAV_LINKS = [
   { label: "Plans", href: "#pricing" },
@@ -14,10 +15,30 @@ const NAV_LINKS = [
   { label: "Devices", href: "#devices" },
   { label: "Reseller", href: "#reseller" },
   { label: "FAQ", href: "#faq" },
+  { label: "Contact", href: CONTACT_ROUTE.href },
 ] as const;
 
-export function SiteHeader() {
+const SUBSCRIPTION_ANCHORS: Record<string, string> = {
+  "#entertainment": "#included",
+  "#how-to-buy": "#subscription-setup",
+  "#devices": "#supported-devices",
+  "#faq": "#subscription-faq",
+};
+
+export function SiteHeader({ page = "home" }: { page?: "home" | "subscription" | "contact" }) {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const subscriptionPage = page === "subscription";
+  const plansHref = subscriptionPage ? "#plans" : SUBSCRIPTION_ROUTE.href;
+  const trialHref = subscriptionPage ? "#subscription-trial" : page === "contact" ? "#contact-trial" : "#free-trial";
+  const navLinks = NAV_LINKS.map((item) => ({
+    ...item,
+    href: item.label === "Plans"
+      ? plansHref
+      : item.href.startsWith("#") && page !== "home"
+        ? (subscriptionPage ? SUBSCRIPTION_ANCHORS[item.href] : undefined) ?? `/${item.href}`
+        : item.href,
+    current: page === "contact" && item.href === CONTACT_ROUTE.href,
+  }));
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -33,7 +54,7 @@ export function SiteHeader() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-white text-navy">
       <div className="container-au flex h-16 items-center justify-between gap-3">
         <a
-          href="#top"
+          href={page === "home" ? "#top" : "/"}
           aria-label="Australia IPTV home"
           onClick={() => setMobileOpen(false)}
         >
@@ -44,10 +65,11 @@ export function SiteHeader() {
           aria-label="Primary navigation"
           className="hidden xl:flex items-center gap-5"
         >
-          {NAV_LINKS.map((item) => (
+          {navLinks.map((item) => (
             <a
               key={item.href}
               href={item.href}
+              aria-current={item.current ? "page" : undefined}
               className="py-1 text-[14px] font-medium text-ink hover:text-navy border-b-2 border-transparent hover:border-red transition-colors"
             >
               {item.label}
@@ -59,7 +81,7 @@ export function SiteHeader() {
           <Button
             size="sm"
             variant="outline-navy"
-            href="#free-trial"
+            href={trialHref}
             withArrow={false}
             className="hidden min-[1340px]:inline-flex"
           >
@@ -68,7 +90,7 @@ export function SiteHeader() {
           <Button
             size="sm"
             variant="primary"
-            href="#pricing"
+            href={plansHref}
             onClick={() => setMobileOpen(false)}
           >
             Buy AU IPTV Subscription
@@ -106,10 +128,11 @@ export function SiteHeader() {
               aria-label="Mobile navigation"
               className="container-au py-4 flex flex-col gap-0.5"
             >
-              {NAV_LINKS.map((item) => (
+              {navLinks.map((item) => (
                 <a
                   key={item.href}
                   href={item.href}
+                  aria-current={item.current ? "page" : undefined}
                   onClick={() => setMobileOpen(false)}
                   className="flex h-10 items-center justify-between rounded-control px-3 font-display text-[15px] font-semibold text-navy hover:bg-navy-50"
                 >
@@ -122,7 +145,7 @@ export function SiteHeader() {
                 <Button
                   size="sm"
                   variant="primary"
-                  href="#pricing"
+                  href={plansHref}
                   onClick={() => setMobileOpen(false)}
                   className="flex-1 min-w-[160px]"
                 >
@@ -131,7 +154,7 @@ export function SiteHeader() {
                 <Button
                   size="sm"
                   variant="outline-navy"
-                  href="#free-trial"
+                  href={trialHref}
                   withArrow={false}
                   onClick={() => setMobileOpen(false)}
                   className="flex-1 min-w-[140px]"

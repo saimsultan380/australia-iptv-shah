@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { INDEXABLE_ROUTES, isPreviewEnvironment, PRODUCTION_HOST, SITE_ORIGIN } from "@/lib/seo";
+import { ALL_ROUTES, isPreviewEnvironment, PRODUCTION_HOST, SITE_ORIGIN } from "@/lib/seo";
 
-const pagePaths = new Set<string>(INDEXABLE_ROUTES.map(({ href }) => href));
+const canonicalPaths = new Set<string>(ALL_ROUTES.map(({ href }) => href));
 
 function canonicalPagePath(pathname: string) {
   let decoded: string;
@@ -17,7 +17,7 @@ function canonicalPagePath(pathname: string) {
   const candidate = `${path}/`;
 
   // Only redirect aliases of real pages. Missing paths can return a direct 404.
-  return pagePaths.has(candidate) ? candidate : undefined;
+  return canonicalPaths.has(candidate) ? candidate : undefined;
 }
 
 export function proxy(request: NextRequest) {

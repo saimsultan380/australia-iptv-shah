@@ -1,0 +1,39 @@
+# Australia IPTV
+
+> Internet-based television service for Australian viewers, offering live TV, sports, movies, TV series, and international entertainment across compatible Smart TVs, streaming sticks, mobile devices, and computers.
+
+- **Website:** https://iptvaustralia-tv.com/
+- **Language / Region:** English (Australia) — `en-AU`
+- **Support & Orders (WhatsApp):** +447472434583 (https://wa.me/447472434583)
+- **Full Documentation:** https://iptvaustralia-tv.com/llms-full.txt
+
+## Key Pages
+
+- [Home](https://iptvaustralia-tv.com/): Complete overview of Australia IPTV plans, entertainment categories, live sports, compatible devices, streaming speeds, reseller programme, and 22 FAQs.
+- [Subscription Plans](https://iptvaustralia-tv.com/iptv-subscription/): Detailed subscription packages, 1/2/3 device options, and free trial information.
+- [Contact](https://iptvaustralia-tv.com/contact/): Enquiry form and direct WhatsApp support (+447472434583).
+- [Terms of Service](https://iptvaustralia-tv.com/terms-of-service/): Subscription, trial, and service terms.
+- [Privacy Policy](https://iptvaustralia-tv.com/privacy-policy/): How visitor and subscriber information is handled.
+- [Refund Policy](https://iptvaustralia-tv.com/refund-policy/): Refund eligibility and remedy requests.
+- [DMCA Policy](https://iptvaustralia-tv.com/dmca/): Broadcaster independence, trademark notice, and copyright takedown procedure.
+
+## Subscription Plans (AUD)
+
+### 1 Device
+- **1 Month IPTV Subscription:** AUD 12 / Month (30 days)
+- **3 Months IPTV Subscription:** AUD 15 / 3 Months (AUD 5.00/mo equivalent)
+- **6 Months IPTV Subscription:** AUD 45 / 6 Months (AUD 7.50/mo equivalent)
+- **12 Months IPTV Subscription (Best Annual Value):** AUD 55 / Year (AUD 4.58/mo equivalent — up to 62% savings vs monthly)
+
+### Multi-Device Options
+- **2 Devices:** AUD 22 (1M) · AUD 29 (3M) · AUD 85 (6M) · AUD 105 (12M)
+- **3 Devices:** AUD 32 (1M) · AUD 42 (3M) · AUD 120 (6M) · AUD 150 (12M)
+
+## Key Capabilities
+
+- **Free Trial:** IPTV free trial available to test channel availability, player compatibility, and home internet performance before purchasing.
+- **Supported Formats:** M3U playlist URLs and Xtream Codes login credentials.
+- **Compatible Devices:** Amazon Firestick, Fire TV Cube, Android TV, Google TV, Samsung Smart TV, LG Smart TV, Sony Smart TV, Hisense, TCL, NVIDIA Shield TV, Apple TV, iPhone & iPad, Android Phones & Tablets, Windows PC, Mac, MAG Box, Formuler Box, Enigma2.
+- **Recommended Players:** TiviMate, IPTV Smarters Pro, IBO Player, XCIPTV, OTT Navigator, UHF, IPTVX, VLC Media Player, MYTVOnline.
+- **Streaming Quality & Speeds:** SD (3–5 Mbps), HD 720p (5–10 Mbps), Full HD 1080p (10–15 Mbps), 4K Ultra HD (25 Mbps or higher).
+- **Coverage:** Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra, Hobart, Darwin, Gold Coast, and regional Australia over NBN, fibre, Wi-Fi, 4G, and 5G.

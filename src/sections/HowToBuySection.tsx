@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { cn } from "@/lib/cn";
 import { HOW_TO_BUY_CONTENT } from "@/lib/siteContent";
+import { getWhatsAppUrl } from "@/lib/legal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Button } from "@/components/Button";
 
@@ -158,8 +159,11 @@ export function HowToBuySection() {
               <Button
                 variant="outline-navy"
                 size="md"
-                href="#footer-contact"
-                placeholderAction="setup-assistance"
+                href={getWhatsAppUrl(
+                  "Hi, I need setup assistance for Australia IPTV."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {HOW_TO_BUY_CONTENT.secondaryCta}
               </Button>

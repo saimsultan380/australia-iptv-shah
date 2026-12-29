@@ -1,0 +1,90 @@
+# Australia IPTV — Complete Reference (`llms-full.txt`)
+
+> Comprehensive reference for Australia IPTV (`https://iptvaustralia-tv.com/`). Built for search engines, AI assistants, and LLM retrieval.
+
+- **Canonical Origin:** https://iptvaustralia-tv.com/
+- **Locale:** `en-AU` (Australia)
+- **WhatsApp Orders & Support:** +447472434583 (https://wa.me/447472434583)
+
+---
+
+## 1. Service Overview
+
+Australia IPTV provides internet-based television subscriptions for Australian households without relying on traditional cable or satellite television. Plans support M3U playlist URLs and Xtream Codes login credentials over NBN, fibre, Wi-Fi, 4G, and 5G broadband connections.
+
+## 2. Subscription Plans & Pricing
+
+| Duration | 1 Device | 2 Devices | 3 Devices |
+|---|---|---|---|
+| 1 Month (30 days) | AUD 12 (AUD 12.00/mo) | AUD 22 (AUD 22.00/mo) | AUD 32 (AUD 32.00/mo) |
+| 3 Months | AUD 15 (AUD 5.00/mo) | AUD 29 (AUD 9.67/mo) | AUD 42 (AUD 14.00/mo) |
+| 6 Months | AUD 45 (AUD 7.50/mo) | AUD 85 (AUD 14.17/mo) | AUD 120 (AUD 20.00/mo) |
+| 12 Months (Best Annual Value) | AUD 55 (AUD 4.58/mo) | AUD 105 (AUD 8.75/mo) | AUD 150 (AUD 12.50/mo) |
+
+## 3. Entertainment & Live Sports Categories
+
+- **Entertainment:** Live Australian TV, Movies & On-Demand Entertainment, TV Shows & Series, News & Current Affairs, Kids & Family Entertainment, Documentaries & Educational Content, International & Multilingual TV, Lifestyle & Reality Television, Music & Entertainment.
+- **Live Sports:** Australian Rules Football (AFL, AFLW), Rugby League & Rugby Union (NRL, State of Origin, Super Rugby Pacific), Live Cricket (Big Bash League, The Ashes, Test, ODI, T20), Football & Soccer (A-League, English Premier League, UEFA Champions League, La Liga, Bundesliga, Serie A), Motorsport & Racing (Formula 1, Supercars Championship, MotoGP, NASCAR), UFC, Boxing & PPV, Basketball & American Sports (NBL, NBA, NFL, MLB, NHL), Tennis, Golf & Other Sports (Australian Open, Wimbledon, ATP, WTA, PGA Tour, netball, cycling).
+
+## 4. Compatible Devices & Recommended IPTV Players
+
+- Amazon Firestick: TiviMate, IPTV Smarters Pro, XCIPTV
+- Amazon Fire TV Cube: TiviMate, IPTV Smarters Pro
+- Android TV: TiviMate, OTT Navigator, IPTV Smarters Pro
+- Google TV: TiviMate, IPTV Smarters Pro
+- Android TV Box: XCIPTV, TiviMate, OTT Navigator
+- Samsung Smart TV: IBO Player, Smart IPTV, SmartOne IPTV
+- LG Smart TV: IBO Player, SmartOne IPTV, SS IPTV
+- Sony Smart TV: TiviMate, IPTV Smarters Pro
+- Hisense Smart TV: IBO Player, supported IPTV apps
+- TCL Smart TV: TiviMate, IBO Player, IPTV Smarters Pro
+- NVIDIA Shield TV: TiviMate, OTT Navigator
+- Xiaomi TV Box: TiviMate, IPTV Smarters Pro
+- Chromecast with Google TV: TiviMate, IPTV Smarters Pro
+- Apple TV: UHF, IPTVX, iPlayTV
+- iPhone & iPad: UHF, IPTVX, GSE Smart IPTV
+- Android Phones & Tablets: Televizo, XCIPTV, IPTV Smarters Pro
+- Windows PC & Laptop: VLC Media Player, MyIPTV Player
+- Mac & MacBook: VLC Media Player, IPTVX
+- MAG Box: Supported IPTV portal
+- Formuler Box: MYTVOnline
+- Enigma2 Devices: Supported IPTV plugins
+
+## 5. Streaming Quality & Recommended Internet Speed
+
+- **SD – Standard Definition:** 3–5 Mbps
+- **HD – 720p:** 5–10 Mbps
+- **Full HD – 1080p:** 10–15 Mbps
+- **4K – Ultra HD:** 25 Mbps or higher
+
+## 6. How to Buy
+
+1. **Select Your IPTV Package:** Compare 1, 3, 6, and 12-month plans.
+2. **Complete Your IPTV Order:** Contact our team via WhatsApp (+447472434583) to confirm your package.
+3. **Receive Your IPTV Credentials:** Obtain login details and configuration instructions.
+4. **Install, Connect & Start Streaming:** Download a compatible IPTV player, enter credentials, and load the playlist.
+
+## 7. Frequently Asked Questions
+
+1. **What is IPTV Australia?** Internet-based television services delivering live TV, movies, series, and video content to Australian viewers through compatible applications and streaming devices.
+2. **How does AU IPTV work?** Uses Internet Protocol Television technology over an internet connection; enter subscription credentials into a compatible IPTV player.
+3. **What is the best IPTV in Australia?** Depends on content licensing, channel availability, pricing, device compatibility, streaming performance, and customer support.
+4. **How much does an IPTV subscription cost in Australia?** Starts at AUD 12 for 1 month, AUD 15 for 3 months, AUD 45 for 6 months, and AUD 55 for 12 months (1 device).
+5. **How do I buy IPTV in Australia?** Select a package, complete ordering, receive credentials, and configure a compatible player.
+6. **Does AU IPTV offer an IPTV free trial?** Yes, request a free trial to evaluate content, streaming performance, and device compatibility before purchasing.
+7. **Which devices support Australian IPTV?** Smart TVs, Amazon Firestick, Android TV, Google TV, Apple TV, smartphones, tablets, Windows PCs, MacBooks, and supported IPTV boxes.
+8. **What is the best IPTV player for Australia IPTV?** TiviMate, IPTV Smarters Pro, IBO Player, XCIPTV, UHF, IPTVX, and VLC Media Player.
+9. **Can I watch AFL and NRL through IPTV in Australia?** Yes, when the provider holds appropriate distribution rights; check current channel and fixture availability.
+10. **Can I watch live sports and PPV with an IPTV subscription?** Depends on the subscription package and broadcasting rights.
+11. **Does Australia IPTV support 4K streaming?** Yes, when source content, device, television, and internet connection meet requirements.
+12. **How much internet speed do I need for IPTV in Australia?** 10–15 Mbps for Full HD; at least 25 Mbps for 4K.
+13. **Does AU IPTV work with NBN internet?** Yes, over NBN fibre and fixed wireless with sufficient bandwidth and stability.
+14. **Is IPTV legal in Australia?** IPTV technology is legal in Australia; providers must hold appropriate distribution rights.
+15. **Can I use my IPTV subscription on multiple devices?** Configure compatible devices per account terms; simultaneous streaming depends on connections included (1, 2, or 3 devices).
+16. **What is the difference between an IPTV provider and an IPTV player?** The provider supplies the subscription and content; the player loads credentials and plays streams.
+17. **What should I consider when comparing IPTV providers in Australia?** Content authorisation, categories, pricing, supported devices, free trial, support, and connection limits.
+18. **Are AUS IPTV and Aussie IPTV the same as Australian IPTV?** Commonly used search terms for Australian internet-based television services.
+19. **How do I subscribe to IPTV and renew my account?** Choose a package and complete your order; contact us before expiry to renew.
+20. **Which AU IPTV subscription offers the best value?** The 12-month subscription at AUD 55 (~AUD 4.58/month for 1 device).
+21. **Can I become an IPTV reseller in Australia?** Yes, contact our team via WhatsApp (+447472434583) for reseller packages and panel access.
+22. **How can I fix IPTV buffering or channels not loading?** Check internet connection, restart device, verify credentials, update IPTV player, or contact support.

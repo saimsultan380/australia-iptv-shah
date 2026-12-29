@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { Check, Devices } from "@phosphor-icons/react";
 import { cn } from "@/lib/cn";
 import { PRICING_CONTENT } from "@/lib/siteContent";
+import { getWhatsAppUrl } from "@/lib/legal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { CommonwealthStar, SouthernCross } from "@/components/SouthernCross";
 import { Button } from "@/components/Button";
@@ -258,8 +259,11 @@ export function PricingSection() {
                 <Button
                   variant={isFeatured ? "primary" : "outline-navy"}
                   size="md"
-                  href="#footer-contact"
-                  placeholderAction={`checkout-${plan.id}-${devices}-device`}
+                  href={getWhatsAppUrl(
+                    `Hi, I would like to buy ${plan.title} (${activeTier.label} – AUD ${currentPricing.price} ${plan.pricePeriod}).`
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-full"
                 >
                   {plan.cta}
@@ -432,8 +436,11 @@ export function PricingSection() {
               <Button
                 variant="primary"
                 size="md"
-                href="#footer-contact"
-                placeholderAction={`subscribe-12-months-${devices}-device`}
+                href={getWhatsAppUrl(
+                  `Hi, I would like to subscribe for 12 Months (${activeTier.label} – ${activeTier.annualPrice}).`
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="sm:whitespace-nowrap"
               >
                 {devices === 1

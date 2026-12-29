@@ -1,0 +1,98 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  color: white;
+  background: var(--navy-deep);
+  padding-block: clamp(42px, 6vw, 100px) 30px;
+}
+
+.heroArt {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  mask-image: linear-gradient(black 74%, transparent 100%);
+}
+
+.heroArt img {
+  object-fit: cover;
+  object-position: 68% center;
+}
+
+.heroCopy {
+  display: grid;
+  gap: 15px;
+  width: min(52%, 640px);
+}
+
+.heroCopy p {
+  max-width: 60ch;
+}
+
+.priceStrip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: clamp(28px, 6vw, 90px);
+}
+
+.priceStrip a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2px 12px;
+  border: 1px solid #ffffff50;
+  border-radius: var(--radius-frame);
+  background: var(--navy-deep);
+  padding: 12px 16px;
+  color: white;
+}
+
+.priceStrip a:hover {
+  border-color: white;
+}
+
+.priceStrip a > span {
+  grid-column: 1 / -1;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.priceStrip a > strong {
+  font-family: var(--font-display);
+  font-size: clamp(20px, 3vw, 31px);
+  line-height: 1.2;
+}
+
+.priceStrip .featuredPrice {
+  background: var(--white);
+  color: var(--navy);
+}
+
+.hero a:focus-visible {
+  outline-color: white;
+}
+
+@media (max-width: 960px) {
+  .hero {
+    padding-top: clamp(170px, 40vw, 340px);
+  }
+
+  .heroArt {
+    height: clamp(235px, 48vw, 440px);
+    mask-image: linear-gradient(black 52%, transparent 100%);
+  }
+
+  .heroArt img {
+    object-position: right center;
+  }
+
+  .heroCopy {
+    width: 100%;
+  }
+}
+
+@media (max-width: 580px) {
+  .priceStrip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
