@@ -8,6 +8,8 @@ export const PRODUCTION_HOST = new URL(SITE_ORIGIN).hostname;
 export const HOME_ROUTE = { href: "/", lastModified: "2026-12-29" } as const;
 export const SUBSCRIPTION_ROUTE = { href: "/iptv-subscription/", lastModified: "2026-12-29" } as const;
 export const CONTACT_ROUTE = { href: "/contact/", lastModified: "2026-12-29" } as const;
+export const INSTALLATION_ROUTE = { href: "/iptv-australia-installation/", lastModified: "2026-12-31" } as const;
+export const RESELLER_ROUTE = { href: "/australia-iptv-reseller/", lastModified: "2026-12-31" } as const;
 export const LEGAL_ROUTES = [
   {
     href: "/terms-of-service/",
@@ -35,7 +37,8 @@ export const LEGAL_ROUTES = [
   },
 ] as const;
 
-export const INDEXABLE_ROUTES = [HOME_ROUTE, SUBSCRIPTION_ROUTE, CONTACT_ROUTE];
+export const INDEXABLE_ROUTES = [HOME_ROUTE, SUBSCRIPTION_ROUTE, INSTALLATION_ROUTE, RESELLER_ROUTE, CONTACT_ROUTE];
+export type SitePage = "home" | "subscription" | "contact" | "installation" | "reseller";
 export const ALL_ROUTES = [...INDEXABLE_ROUTES, ...LEGAL_ROUTES];
 type PagePath = (typeof ALL_ROUTES)[number]["href"];
 

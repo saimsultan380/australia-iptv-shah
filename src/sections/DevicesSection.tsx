@@ -11,6 +11,7 @@ import {
 import { SectionHeader } from "@/components/SectionHeader";
 import { CommonwealthStar } from "@/components/SouthernCross";
 import { Button } from "@/components/Button";
+import { INSTALLATION_ROUTE } from "@/lib/seo";
 
 const DEVICE_TABS: ReadonlyArray<{
   key: DeviceCategoryKey;
@@ -75,7 +76,7 @@ export function DevicesSection() {
             </div>
 
             <div className="flex flex-wrap gap-2.5">
-              <Button variant="primary" size="md" href="#how-to-buy">
+              <Button variant="primary" size="md" href={INSTALLATION_ROUTE.href}>
                 {DEVICES_CONTENT.primaryCta}
               </Button>
               <Button variant="outline-navy" size="md" href="#device-directory">

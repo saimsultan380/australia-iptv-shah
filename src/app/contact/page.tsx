@@ -10,7 +10,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/sections/FinalCtaAndFooter";
 import { CONTACT_CONTENT as copy } from "@/lib/contactContent";
 import { getWhatsAppUrl } from "@/lib/legal";
-import { canonicalUrl, CONTACT_ROUTE, pageMetadata, SUBSCRIPTION_ROUTE } from "@/lib/seo";
+import { canonicalUrl, CONTACT_ROUTE, INSTALLATION_ROUTE, pageMetadata, RESELLER_ROUTE, SUBSCRIPTION_ROUTE } from "@/lib/seo";
 import { ContactEnquiryForm } from "./ContactEnquiryForm";
 import styles from "./contact.module.css";
 
@@ -211,7 +211,7 @@ export default function ContactPage() {
               <Title label="Device Setup" heading={copy.install.heading} intro={copy.install.intro} />
               <Image src="/images/iptv-compatible-devices.webp" alt="Desktop, laptop, tablet and phone with different streaming scenes." width={1200} height={800} sizes="(min-width: 1024px) 44vw, 90vw" className="mb-5 h-auto w-full max-w-[510px]" />
               <div className="flex flex-wrap gap-3">
-                <Button href={`${SUBSCRIPTION_ROUTE.href}#subscription-setup`} variant="outline-navy">{copy.install.buttons[0]}</Button>
+                <Button href={INSTALLATION_ROUTE.href} variant="outline-navy">{copy.install.buttons[0]}</Button>
                 <Button href={setupHref} {...external}>{copy.install.buttons[1]}</Button>
               </div>
             </div>
@@ -235,7 +235,7 @@ export default function ContactPage() {
               <div className="space-y-3 text-ink-2">{copy.reseller.paragraphs.map((p) => <p key={p}>{p}</p>)}</div>
               <Image src="/images/iptv-reseller.webp" alt="Illustrative reseller dashboard with a red growth arrow." width={1280} height={960} sizes="(min-width: 1024px) 36vw, 82vw" className="mx-auto my-5 h-auto w-full max-w-[350px]" />
               <div className="flex flex-wrap gap-3">
-                <Button href="/#reseller" variant="outline-navy">{copy.reseller.buttons[0]}</Button>
+                <Button href={RESELLER_ROUTE.href} variant="outline-navy">{copy.reseller.buttons[0]}</Button>
                 <Button href={resellerHref} {...external}>{copy.reseller.buttons[1]}</Button>
               </div>
             </article>

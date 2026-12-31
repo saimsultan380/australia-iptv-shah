@@ -7,7 +7,7 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/sections/FinalCtaAndFooter";
 import { getWhatsAppUrl } from "@/lib/legal";
-import { canonicalUrl, CONTACT_ROUTE, pageMetadata, SUBSCRIPTION_ROUTE } from "@/lib/seo";
+import { canonicalUrl, CONTACT_ROUTE, INSTALLATION_ROUTE, pageMetadata, SUBSCRIPTION_ROUTE } from "@/lib/seo";
 import { SUBSCRIPTION_CONTENT as copy } from "@/lib/subscriptionContent";
 import styles from "./subscription.module.css";
 
@@ -228,7 +228,7 @@ export default function SubscriptionPage() {
             <div className="lg:sticky lg:top-24">
               <SectionTitle label="Compatible Devices" heading={copy.devices.heading} intro={copy.devices.intro} />
               <Image src="/images/iptv-compatible-devices.webp" alt="Monitor, laptop, tablet and phone with streaming content on their screens." width={1200} height={800} sizes="(min-width: 1024px) 42vw, 92vw" className="mb-6 h-auto w-full max-w-[520px]" />
-              <Button href="#subscription-setup" variant="outline-navy">{copy.devices.cta}</Button>
+              <Button href={INSTALLATION_ROUTE.href} variant="outline-navy">{copy.devices.cta}</Button>
             </div>
             <div>
               <DataTable columns={copy.devices.columns} rows={copy.devices.rows} label="Devices and recommended IPTV players" />

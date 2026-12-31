@@ -1,0 +1,59 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  background: var(--navy-deep);
+  color: white;
+  padding-block: clamp(54px, 7vw, 105px);
+}
+
+.heroArt {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+.heroArt img {
+  object-fit: cover;
+  object-position: 69% center;
+}
+
+.heroArt::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(90deg, #000a22de, #000a22b0 47%, transparent 76%);
+}
+
+.heroCopy {
+  display: grid;
+  max-width: min(57%, 660px);
+  gap: 14px;
+}
+
+.hero a:focus-visible {
+  outline-color: white;
+}
+
+.accordion:target {
+  border-color: var(--navy);
+  background: var(--navy-50);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding-top: clamp(170px, 39vw, 337px);
+    padding-bottom: 36px;
+  }
+
+  .heroArt {
+    height: clamp(225px, 50vw, 420px);
+    mask-image: linear-gradient(black 50%, transparent);
+  }
+
+  .heroArt img {
+    object-position: 91% center;
+  }
+
+  .heroArt::after { display: none; }
+  .heroCopy { max-width: 680px; }
+}

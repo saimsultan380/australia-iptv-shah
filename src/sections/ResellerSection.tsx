@@ -4,6 +4,7 @@ import { RESELLER_CONTENT } from "@/lib/siteContent";
 import { getWhatsAppUrl } from "@/lib/legal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Button } from "@/components/Button";
+import { RESELLER_ROUTE } from "@/lib/seo";
 
 export function ResellerSection() {
   return (
@@ -61,11 +62,7 @@ export function ResellerSection() {
               <Button
                 variant="primary"
                 size="md"
-                href={getWhatsAppUrl(
-                  "Hi, I would like to become an Australia IPTV reseller."
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={RESELLER_ROUTE.href}
               >
                 {RESELLER_CONTENT.primaryCta}
               </Button>

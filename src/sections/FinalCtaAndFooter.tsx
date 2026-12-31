@@ -10,7 +10,7 @@ import {
   LEGAL_LINKS,
   SUPPORT_PHONE,
 } from "@/lib/legal";
-import { CONTACT_ROUTE, SUBSCRIPTION_ROUTE } from "@/lib/seo";
+import { CONTACT_ROUTE, INSTALLATION_ROUTE, RESELLER_ROUTE, SUBSCRIPTION_ROUTE, type SitePage } from "@/lib/seo";
 import styles from "./FinalCtaAndFooter.module.css";
 
 export function FinalCtaAndFooter() {
@@ -85,9 +85,9 @@ export function FinalCtaAndFooter() {
   );
 }
 
-export function SiteFooter({ page = "home" }: { page?: "home" | "subscription" | "contact" }) {
+export function SiteFooter({ page = "home" }: { page?: SitePage }) {
   const homePrefix = page === "home" ? "" : "/";
-  const trialHref = page === "subscription" ? "#subscription-trial" : page === "contact" ? "#contact-trial" : "#free-trial";
+  const trialHref = page === "subscription" ? "#subscription-trial" : page === "contact" ? "#contact-trial" : page === "installation" ? "#guide-trial" : page === "reseller" ? "/#free-trial" : "#free-trial";
   /* Architectural Footer */
   return (
     <footer
@@ -163,14 +163,19 @@ export function SiteFooter({ page = "home" }: { page?: "home" | "subscription" |
                 </a>
               </li>
               <li>
+                <Link href={INSTALLATION_ROUTE.href} aria-current={page === "installation" ? "page" : undefined} className="hover:underline decoration-red underline-offset-4">
+                  IPTV Installation Guide
+                </Link>
+              </li>
+              <li>
                 <a href={`${homePrefix}#streaming-quality`} className="hover:underline decoration-red underline-offset-4">
                   HD, Full HD &amp; 4K Speeds
                 </a>
               </li>
               <li>
-                <a href={`${homePrefix}#reseller`} className="hover:underline decoration-red underline-offset-4">
+                <Link href={RESELLER_ROUTE.href} aria-current={page === "reseller" ? "page" : undefined} className="hover:underline decoration-red underline-offset-4">
                   IPTV Reseller Programme
-                </a>
+                </Link>
               </li>
               <li>
                 <a href={`${homePrefix}#faq`} className="hover:underline decoration-red underline-offset-4">

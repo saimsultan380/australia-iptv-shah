@@ -1,0 +1,49 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  background: var(--navy-deep);
+  color: white;
+  padding-block: clamp(56px, 7vw, 112px);
+}
+
+.heroArt {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+.heroArt img {
+  object-fit: cover;
+  object-position: 73% center;
+}
+
+.heroArt::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(90deg, #000a22bf, #000a2299 43%, transparent 72%);
+}
+
+.heroCopy {
+  display: grid;
+  max-width: min(55%, 660px);
+  gap: 14px;
+}
+
+.hero a:focus-visible { outline-color: white; }
+
+@media (max-width: 900px) {
+  .hero {
+    padding-top: clamp(170px, 40vw, 345px);
+    padding-bottom: 39px;
+  }
+
+  .heroArt {
+    height: clamp(225px, 49vw, 425px);
+    mask-image: linear-gradient(black 50%, transparent);
+  }
+
+  .heroArt img { object-position: 93% center; }
+  .heroArt::after { display: none; }
+  .heroCopy { max-width: 680px; }
+}
